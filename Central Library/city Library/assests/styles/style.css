@@ -1,0 +1,122 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.login-bg {
+    background-image: url("../images/pexels-george-milton-7034601.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.login-overlay {
+    /* background-color: rgba(226, 208, 208, 0.5);  */
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+body {
+  background: #f4e1c1;
+}
+body {
+    background-image: url("../images/pexels-pixabay-261821.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+img {
+  border-radius: 5px;
+}
+
+h4 {
+  margin-top: 20px;
+}
+.carousel img {
+  max-height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.carousel img:hover {
+  transform: scale(1.05);
+}
+.mt-4{
+    color: burlywood;
+}
+/* Navbar button style */
+.navbar-nav .nav-link {
+    padding: 10px 18px;
+    margin: 0 6px;
+    border-radius: 6px;
+    font-weight: 500;
+    color: #5a3e2b;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+    background-color: #8b5e3c;   /* brown / library tone */
+    color: #ffffff;
+    transform: translateX(6px);  /* move right */
+}
+
+/* Active page style (optional) */
+ .navbar-nav .nav-link.active {
+    background-color: #5a3e2b;
+    color: #ffffff;
+}
+.card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+} 
+
+
+#cardweek {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    border: 1px solid #777;
+    background-color: transparent;
+}
+/* .welcome-marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #6b3f1d;
+    animation: slideText 10s linear infinite;
+}
+
+@keyframes slideText {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+} */
+#available{
+    background-image: url(../images/pexels-fwstudio-33348-139312.jpg);
+     background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+#button {
+    position: absolute;
+    color:bisque;
+    right: 20px;
+}
+

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="./assests/styles/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="container-fluid py-3 bg-light">
+  <div class="row align-items-center">
+    
+    <div class="col-md-6">
+      <h2 class="fw-bold">City Central Library</h2>
+    </div>
+
+    <form class="d-flex justify-content-end gap-2">
+  <input type="text" class="form-control w-25" placeholder="Username">
+  <input type="password" class="form-control w-25" placeholder="Password">
+  <button class="btn btn-dark">Login</button>
+</form>
+
+
+  </div>
+</div>
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-top border-bottom">
+    <div class="container">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Browse</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">How it works</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Our plans</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<!-- Main Content Layout -->
+<div class="container my-4">
+  <div class="row">
+
+    <!-- LEFT CONTENT -->
+    <div class="col-md-8">
+
+      <!-- Browse Section -->
+      <div class="card mb-4">
+        <div class="row g-0">
+          <div class="col-md-6 p-3">
+              <!-- <p class="welcome-marquee">Welcome to City Central Library.</p> -->
+            <h3> Browse</h3>
+            <p>Browse our books collection online and add them to your personal list.</p>
+          </div>
+          <div class="col-md-6">
+            <img src="./assests/images/pexels-lum3n-44775-309724.jpg" class="img-fluid rounded-end">
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Rated Books -->
+      <h4 class="mt-4">Top Rated Books</h4>
+
+<div id="topRatedCarousel" class="carousel slide" data-bs-ride="carousel">
+  
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="row text-center">
+        <div class="col-3"><img src="./assests/images/Book1.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book2.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book3.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book4.jpg" class="img-fluid"></div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="row text-center">
+        <div class="col-3"><img src="./assests/images/Book5.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book6.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book7.jpg" class="img-fluid"></div>
+        <div class="col-3"><img src="./assests/images/Book8.jpg" class="img-fluid"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#topRatedCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#topRatedCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div><br><br>
+<a href="./books.html" class="btn btn-success w-30">Available Books</a>
+
+      <!-- Latest Arrivals -->
+      <h4 class="mt-4">Latest Arrivals</h4>
+      <div class="row">
+        <div class="col-md-3"><img src="./assests/images/Lbook1.jpg" class="img-fluid"></div>
+        <div class="col-md-3"><img src="./assests/images/Lbook2.jpg" class="img-fluid"></div>
+        <div class="col-md-3"><img src="./assests/images/Lbook3.jpg" class="img-fluid"></div>
+        <div class="col-md-3"><img src="./assests/images/Lbook4.jpg" class="img-fluid"></div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="col-md-4">
+
+      <!-- Search -->
+      <div class="card mb-3 p-3">
+        <input type="text" class="form-control" placeholder="Search title / author">
+      </div>
+
+      <!-- Categories -->
+      <div class="card mb-3 p-3">
+        <h5>Categories</h5>
+        <ul class="list-unstyled">
+          <li><i><b>Fantasy</b></i></li>
+          <li><i><b>Biography</b></i></li>
+          <li><i><b>Children</b></i></li>
+          <li><i><b>Comics</b></i></li>
+          <li><i><b>Crime</b></i></li>
+        </ul>
+      </div>
+
+      <!-- Book of the Week -->
+      <div class="card mb-3 p-3">
+        <h5>Book of the Week</h5>    
+        <div class="text-center"><img src="./assests/images/Wbook.jpg" class="img-fluid mb-2"></div>
+        <p>Tusk Love is a popular romantasy novel by Thea Guanzon, set in the Critical Role world of Exandria, featuring a merchant's daughter, Guinevere, and a half-orc named Oskar, exploring their blossoming romance as they travel together, known for its spicy scenes, short chapters, and connection to the Vox Machina campaign.</p>
+        <button id="cardweek">>>More</button>
+      </div>
+
+      <!-- Author -->
+      <div class="card p-3">
+        <h5>Author on Focus</h5>
+        <div class="text-center"><img src="./assests/images/Auther.jpg" class="img-fluid rounded mb-2"></div>
+        <p>Thea Guanzon is a New York Times and Sunday Times bestselling author known for her "romantasy" novels that blend high fantasy with steamy romance. Based in Metro Manila, Philippines, she transitioned from a career in international politics and women's rights to become a leading voice in Southeast Asian-inspired fantasy. </p>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 City Central Library</p>
+</footer>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
